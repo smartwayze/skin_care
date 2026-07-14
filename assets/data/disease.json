@@ -1,0 +1,152 @@
+[
+  {
+    "disease": "Acne",
+    "symptoms": "pimples, blackheads, whiteheads, oily skin, redness, inflammation, spots on face, cysts, nodules, zits",
+    "precautions": "Wash face twice daily with gentle cleanser. Avoid touching your face. Use non-comedogenic products. Stay hydrated. Avoid sugary and oily foods. Change pillowcases regularly. Consult a dermatologist for severe cases."
+  },
+  {
+    "disease": "Eczema",
+    "symptoms": "dry skin, itching, rash, redness, flaking, scaly patches, inflamed skin, sensitive skin, cracked skin, weeping sores",
+    "precautions": "Moisturize regularly with fragrance-free lotion. Avoid harsh soaps and detergents. Use fragrance-free products. Avoid scratching. Wear soft breathable cotton clothing. Use lukewarm water when bathing."
+  },
+  {
+    "disease": "Psoriasis",
+    "symptoms": "red patches, silver scales, dry cracked skin, itching, burning, thick nails, joint stiffness, plaques, scaly skin",
+    "precautions": "Keep skin moisturized. Avoid triggers like stress and smoking. Use medicated shampoos. Get moderate sun exposure. Avoid skin injuries. Consult a dermatologist for treatment."
+  },
+  {
+    "disease": "Rosacea",
+    "symptoms": "facial redness, flushing, visible blood vessels, bumps, swollen skin, eye irritation, burning sensation, blushing, pus-filled pimples",
+    "precautions": "Avoid spicy food and alcohol. Use sunscreen daily. Avoid extreme temperatures. Use gentle skincare products. Avoid rubbing face. Consult a dermatologist."
+  },
+  {
+    "disease": "Hives (Urticaria)",
+    "symptoms": "raised welts, itching, swelling, red patches, burning skin, allergic reaction, bumps, wheals, angioedema",
+    "precautions": "Identify and avoid triggers. Take antihistamines as prescribed. Apply cool compress. Wear loose clothing. Seek medical help if swelling affects breathing."
+  },
+  {
+    "disease": "Ringworm",
+    "symptoms": "circular rash, ring-shaped patches, itchy skin, scaly skin, hair loss, red ring on skin, fungal infection, round lesion",
+    "precautions": "Keep skin clean and dry. Avoid sharing personal items like towels or combs. Use antifungal cream. Wash hands frequently. Avoid contact with infected animals."
+  },
+  {
+    "disease": "Vitiligo",
+    "symptoms": "white patches, loss of skin color, depigmentation, pale patches, discoloration, milky white spots, pigment loss",
+    "precautions": "Use sunscreen on affected areas daily. Avoid skin trauma. Consult a dermatologist for treatment options. Use camouflage cosmetics if needed. Protect skin from sun."
+  },
+  {
+    "disease": "Contact Dermatitis",
+    "symptoms": "rash, itching, blisters, redness, swelling, dry skin, burning after contact, skin reaction, allergic rash",
+    "precautions": "Identify and avoid the allergen or irritant. Use hypoallergenic products. Apply soothing creams. Wear protective gloves when handling chemicals. Consult a doctor if persistent."
+  },
+  {
+    "disease": "Melasma",
+    "symptoms": "brown patches, dark spots, uneven skin tone, discoloration on face, hyperpigmentation, tan patches, facial spots",
+    "precautions": "Use broad-spectrum sunscreen daily. Avoid sun exposure especially during peak hours. Use skin-lightening creams with hydroquinone. Consult dermatologist for chemical peel or laser treatment."
+  },
+  {
+    "disease": "Seborrheic Dermatitis",
+    "symptoms": "dandruff, flaky scalp, oily skin, red skin, scaly patches on scalp, itchy scalp, crusty skin, greasy scales, yellowish flakes",
+    "precautions": "Use medicated dandruff shampoo containing selenium sulfide or zinc. Keep skin clean. Avoid oily hair products. Manage stress levels. Consult doctor for persistent cases."
+  },
+  {
+    "disease": "Warts",
+    "symptoms": "rough bumps, skin growths, hard lumps, cauliflower-like skin, wart on hands or feet, plantar wart, verruca",
+    "precautions": "Avoid touching warts. Keep skin clean and dry. Do not share towels or shoes. Consult a doctor for removal options like cryotherapy or laser."
+  },
+  {
+    "disease": "Cold Sores",
+    "symptoms": "blisters on lips, tingling, burning around mouth, painful sores, fluid-filled blisters, fever blister, herpes labialis",
+    "precautions": "Avoid touching sores. Do not share utensils or lip products. Use antiviral cream as soon as tingling starts. Avoid triggers like stress and sun exposure. Use lip balm with SPF."
+  },
+  {
+    "disease": "Dry Skin (Xerosis)",
+    "symptoms": "dry skin, flaking, rough texture, tightness, itching, cracking, dull skin, ashy skin, peeling skin",
+    "precautions": "Moisturize immediately after bathing. Use mild soap. Drink plenty of water daily. Use a humidifier indoors. Avoid hot showers. Use gentle exfoliant weekly."
+  },
+  {
+    "disease": "Sunburn",
+    "symptoms": "red skin, painful skin, peeling, blistering, swollen skin, hot skin after sun exposure, sun damage, tender skin",
+    "precautions": "Apply aloe vera or soothing lotion. Stay hydrated. Avoid further sun exposure. Use sunscreen SPF 30 or higher. Take cool baths. Do not pop blisters."
+  },
+  {
+    "disease": "Hyperpigmentation",
+    "symptoms": "dark spots, uneven skin tone, age spots, brown patches, skin discoloration, liver spots, sun spots, dark marks",
+    "precautions": "Use sunscreen daily. Apply vitamin C serum. Avoid picking at skin. Try niacinamide or kojic acid products. Consult a dermatologist for laser or chemical peel treatment."
+  },
+  {
+    "disease": "Folliculitis",
+    "symptoms": "infected hair follicles, small red bumps, pustules, itching around hair follicle, pus-filled pimples, razor bumps, ingrown hair",
+    "precautions": "Keep skin clean. Avoid tight clothing. Use clean razors. Do not shave too closely. Use antibacterial soap. Avoid sharing towels or razors."
+  },
+  {
+    "disease": "Cellulitis",
+    "symptoms": "swollen red skin, warm skin, tender skin, skin infection, fever with skin redness, spreading redness, painful swelling",
+    "precautions": "Seek immediate medical attention. Take prescribed antibiotics. Keep wound clean. Elevate the affected area. Do not squeeze or drain the area yourself."
+  },
+  {
+    "disease": "Impetigo",
+    "symptoms": "honey-colored crusts, blisters, sores around nose and mouth, red sores, contagious skin infection, weeping sores",
+    "precautions": "Keep the affected area clean. Avoid touching or scratching sores. Use prescribed antibiotic cream. Wash hands frequently. Do not share personal items."
+  },
+  {
+    "disease": "Fungal Infection",
+    "symptoms": "itchy skin, ring-shaped rash, scaly patches, red skin, athlete's foot, nail discoloration, jock itch, cracked skin between toes",
+    "precautions": "Keep skin dry especially between toes. Wear breathable footwear. Use antifungal powder or cream. Change socks daily. Avoid walking barefoot in public areas."
+  },
+  {
+    "disease": "Chickenpox",
+    "symptoms": "red spots, itchy blisters, fever, fatigue, fluid-filled vesicles, scabs, rash spreading over body, tiredness",
+    "precautions": "Avoid scratching. Trim nails to prevent infection. Use calamine lotion for itching. Stay hydrated. Isolate to prevent spreading. Consult a doctor for antiviral medication."
+  },
+  {
+    "disease": "Shingles",
+    "symptoms": "painful rash, burning sensation, blisters on one side of body, nerve pain, tingling, stripe of blisters, sensitivity to touch",
+    "precautions": "Seek medical treatment immediately. Take antiviral medication. Keep rash clean and dry. Avoid contact with pregnant women or immunocompromised individuals. Use pain relievers as prescribed."
+  },
+  {
+    "disease": "Scabies",
+    "symptoms": "intense itching at night, burrow tracks, rash between fingers, pimple-like rash, itchy skin mites, rash on wrist or elbow",
+    "precautions": "Use prescribed scabicide lotion over entire body. Wash all clothing and bedding in hot water. Avoid skin-to-skin contact until treated. Treat all household members simultaneously."
+  },
+  {
+    "disease": "Keratosis Pilaris",
+    "symptoms": "rough bumpy skin, small bumps on arms or thighs, chicken skin, dry rough patches, painless bumps, goosebump-like skin",
+    "precautions": "Moisturize regularly. Use gentle exfoliating scrub. Use lotion with lactic acid or urea. Avoid dry air. Do not pick or scratch bumps."
+  },
+  {
+    "disease": "Stretch Marks",
+    "symptoms": "streaks on skin, lines on stomach or thighs, pink or red streaks, indented streaks, silver or white marks on skin",
+    "precautions": "Keep skin well moisturized. Use retinoid creams. Maintain a healthy weight. Stay hydrated. Consult dermatologist for laser or microdermabrasion treatment."
+  },
+  {
+    "disease": "Blackheads",
+    "symptoms": "small dark spots, clogged pores, open comedones, bumpy skin texture, oily skin, spots on nose or chin",
+    "precautions": "Cleanse face regularly. Use salicylic acid products. Avoid heavy makeup. Use oil-free moisturizer. Do not squeeze blackheads. Use clay masks weekly."
+  },
+  {
+    "disease": "Whiteheads",
+    "symptoms": "small white bumps, closed comedones, clogged pores, tiny white spots on face, bumpy skin, raised white dots",
+    "precautions": "Use gentle exfoliants. Cleanse face twice daily. Use non-comedogenic products. Apply benzoyl peroxide cream. Avoid touching face with hands."
+  },
+  {
+    "disease": "Dark Circles",
+    "symptoms": "dark under eyes, puffy eyes, discoloration under eyes, shadows under eyes, tired looking eyes, dark rings",
+    "precautions": "Get adequate sleep. Use cold compress. Apply eye cream with vitamin K or retinol. Stay hydrated. Reduce salt intake. Use sunscreen under eyes."
+  },
+  {
+    "disease": "Oily Skin",
+    "symptoms": "shiny skin, greasy face, enlarged pores, frequent breakouts, thick skin, makeup slides off, oily t-zone",
+    "precautions": "Wash face twice daily with gentle cleanser. Use oil-free moisturizer. Use blotting papers. Apply mattifying primer. Avoid over-washing as it increases oil production."
+  },
+  {
+    "disease": "Sensitive Skin",
+    "symptoms": "skin reactions, redness, burning, stinging, itching after product use, flushing easily, skin tightness, allergic reactions",
+    "precautions": "Use fragrance-free products. Patch test new products before use. Avoid harsh chemicals. Use gentle cleansers. Protect skin from extreme weather."
+  },
+  {
+    "disease": "Skin Tags",
+    "symptoms": "small soft growths, flesh-colored tags, hanging skin, painless skin bumps, benign skin growths on neck or armpits",
+    "precautions": "Do not attempt to remove at home. Consult a dermatologist for removal. Keep area clean. Avoid friction from clothing or jewelry on affected area."
+  }
+]

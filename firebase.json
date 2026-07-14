@@ -1,0 +1,31 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "skincare-8d81d",
+          "appId": "1:187665756568:android:db388baf8daf8fd662bbed",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "skincare-8d81d",
+          "configurations": {
+            "android": "1:187665756568:android:db388baf8daf8fd662bbed",
+            "ios": "1:187665756568:ios:9dc26273aa346d4c62bbed",
+            "macos": "1:187665756568:ios:9dc26273aa346d4c62bbed",
+            "web": "1:187665756568:web:f5a597c3814bd19062bbed",
+            "windows": "1:187665756568:web:864a2c8520e42d0062bbed"
+          }
+        }
+      }
+    }
+  }
+}
